@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-11-30T11:47:51+00:00",
+ "actualizado": "2026-11-30T17:29:45+00:00",
  "prueba": false,
- "bytes_historico": 21052478,
- "bytes_capturas_sueltas": 184101282,
- "capturas_sueltas": 1606,
+ "bytes_historico": 21049442,
+ "bytes_capturas_sueltas": 278294438,
+ "capturas_sueltas": 2323,
  "fuentes": {
   "bicing": {
    "filas": 4440937,
@@ -50,13 +50,6 @@
  },
  "ultima_ejecucion": {
   "hecho": [
-   "día 2026-11-29 bicing: 1439 capturas -> 771,742 filas (1.61 MB tabla + 1.65 MB crudo)",
-   "día 2026-11-29 bicing_info: 4 capturas -> 2,148 filas (0.03 MB tabla + 0.02 MB crudo)",
-   "día 2026-11-29 trafico: 239 capturas -> 127,148 filas (0.04 MB tabla + 0.04 MB crudo)",
-   "día 2026-11-29 tiempo: 96 capturas -> 96 filas (0.01 MB tabla + 0.00 MB crudo)",
-   "día 2026-11-29 bus: 720 capturas -> 49,777 filas (0.31 MB tabla + 0.48 MB crudo)",
-   "día 2026-11-29 incidencias_bcn: 239 capturas -> 1,169 filas (0.00 MB tabla + 0.00 MB crudo)",
-   "día 2026-11-29 incidencias_sct: 288 capturas -> 52,881 filas (0.02 MB tabla + 0.07 MB crudo)",
    "referencias: estaciones_bicing (545), tramos_trafico (527), paradas_bus (4284), lineas_bus (129), calendario (730)",
    "gold bicing_15min 2026-11-27: 52,291 filas",
    "gold trafico_15min 2026-11-27: 50,008 filas",
@@ -92,21 +85,7 @@
    "AVISO calidad 2026-11-28 incidencias_bcn: 245/288 capturas, mayor hueco 16.0 min",
    "AVISO calidad 2026-11-29 trafico: 239/288 capturas, mayor hueco 20.0 min",
    "AVISO calidad 2026-11-29 incidencias_bcn: 239/288 capturas, mayor hueco 20.0 min",
-   "catálogo: 14 tablas",
-   "semana 2026-W48 bicing: 6 archivos de dia -> 4,440,937 filas (4.40 MB)",
-   "semana 2026-W48 bicing_info: 6 archivos de dia -> 11,927 filas (0.19 MB)",
-   "semana 2026-W48 trafico: 6 archivos de dia -> 705,964 filas (0.23 MB)",
-   "semana 2026-W48 tiempo: 6 archivos de dia -> 545 filas (0.03 MB)",
-   "semana 2026-W48 bus: 6 archivos de dia -> 342,341 filas (2.09 MB)",
-   "semana 2026-W48 incidencias_bcn: 6 archivos de dia -> 6,794 filas (0.02 MB)",
-   "semana 2026-W48 incidencias_sct: 6 archivos de dia -> 312,462 filas (0.14 MB)",
-   "mes 2026-11 bicing: 1 archivos de semana -> 4,440,937 filas (4.09 MB)",
-   "mes 2026-11 bicing_info: 1 archivos de semana -> 11,927 filas (0.05 MB)",
-   "mes 2026-11 trafico: 1 archivos de semana -> 705,964 filas (0.31 MB)",
-   "mes 2026-11 tiempo: 1 archivos de semana -> 545 filas (0.01 MB)",
-   "mes 2026-11 bus: 1 archivos de semana -> 342,341 filas (1.95 MB)",
-   "mes 2026-11 incidencias_bcn: 1 archivos de semana -> 6,794 filas (0.02 MB)",
-   "mes 2026-11 incidencias_sct: 1 archivos de semana -> 312,462 filas (0.10 MB)"
+   "catálogo: 14 tablas"
   ],
   "errores": []
  }
