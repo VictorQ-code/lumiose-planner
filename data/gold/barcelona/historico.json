@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-03T00:38:18+00:00",
+ "actualizado": "2026-12-03T05:38:59+00:00",
  "prueba": false,
- "bytes_historico": 33583285,
- "bytes_capturas_sueltas": 25977232,
- "capturas_sueltas": 214,
+ "bytes_historico": 33584481,
+ "bytes_capturas_sueltas": 106184990,
+ "capturas_sueltas": 846,
  "fuentes": {
   "bicing": {
    "filas": 6796592,
@@ -50,13 +50,6 @@
  },
  "ultima_ejecucion": {
   "hecho": [
-   "día 2026-12-02 bicing: 1440 capturas -> 787,680 filas (0.61 MB tabla + 1.94 MB crudo)",
-   "día 2026-12-02 bicing_info: 4 capturas -> 2,188 filas (0.03 MB tabla + 0.02 MB crudo)",
-   "día 2026-12-02 trafico: 239 capturas -> 127,148 filas (0.04 MB tabla + 0.05 MB crudo)",
-   "día 2026-12-02 tiempo: 97 capturas -> 97 filas (0.01 MB tabla + 0.00 MB crudo)",
-   "día 2026-12-02 bus: 720 capturas -> 67,598 filas (0.41 MB tabla + 0.62 MB crudo)",
-   "día 2026-12-02 incidencias_bcn: 239 capturas -> 1,338 filas (0.01 MB tabla + 0.00 MB crudo)",
-   "día 2026-12-02 incidencias_sct: 289 capturas -> 66,332 filas (0.03 MB tabla + 0.10 MB crudo)",
    "referencias: estaciones_bicing (547), tramos_trafico (527), paradas_bus (4284), lineas_bus (129), calendario (730)",
    "gold bicing_15min 2026-11-30: 52,060 filas",
    "gold trafico_15min 2026-11-30: 51,072 filas",
