@@ -1,62 +1,63 @@
 {
- "actualizado": "2026-12-21T13:34:14+00:00",
+ "actualizado": "2026-12-22T09:01:17+00:00",
  "prueba": false,
- "bytes_historico": 103028379,
- "bytes_capturas_sueltas": 182877801,
- "capturas_sueltas": 1844,
+ "bytes_historico": 106661686,
+ "bytes_capturas_sueltas": 120909111,
+ "capturas_sueltas": 1263,
  "fuentes": {
   "bicing": {
-   "filas": 21004574,
-   "bytes": 22774531,
+   "filas": 21795134,
+   "bytes": 23340216,
    "desde": "2026-11-24T06:28:05+00:00",
-   "hasta": "2026-12-20T22:59:05+00:00"
+   "hasta": "2026-12-21T22:59:05+00:00"
   },
   "bicing_info": {
-   "filas": 57941,
-   "bytes": 726340,
+   "filas": 60137,
+   "bytes": 758961,
    "desde": "2026-11-24T12:00:05+00:00",
-   "hasta": "2026-12-20T18:00:05+00:00"
+   "hasta": "2026-12-21T18:00:05+00:00"
   },
   "trafico": {
-   "filas": 3412350,
-   "bytes": 1114757,
+   "filas": 3544248,
+   "bytes": 1155619,
    "desde": "2026-11-24T07:00:05+00:00",
-   "hasta": "2026-12-20T22:55:05+00:00"
+   "hasta": "2026-12-21T22:57:05+00:00"
   },
   "tiempo": {
-   "filas": 2564,
-   "bytes": 99711,
+   "filas": 2660,
+   "bytes": 104963,
    "desde": "2026-11-24T06:30:05+00:00",
-   "hasta": "2026-12-20T22:45:05+00:00"
+   "hasta": "2026-12-21T22:45:05+00:00"
   },
   "bus": {
-   "filas": 1644438,
-   "bytes": 9794259,
+   "filas": 1712100,
+   "bytes": 10199895,
    "desde": "2026-11-24T13:14:05+00:00",
-   "hasta": "2026-12-20T22:58:05+00:00"
+   "hasta": "2026-12-21T22:58:05+00:00"
   },
   "incidencias_bcn": {
-   "filas": 30769,
-   "bytes": 108446,
+   "filas": 32084,
+   "bytes": 113750,
    "desde": "2026-11-24T20:34:05+00:00",
-   "hasta": "2026-12-20T22:55:05+00:00"
+   "hasta": "2026-12-21T22:57:05+00:00"
   },
   "incidencias_sct": {
-   "filas": 1527913,
-   "bytes": 619737,
+   "filas": 1581373,
+   "bytes": 643419,
    "desde": "2026-11-24T20:33:05+00:00",
-   "hasta": "2026-12-20T22:55:05+00:00"
+   "hasta": "2026-12-21T22:55:05+00:00"
   }
  },
  "ultima_ejecucion": {
   "hecho": [
+   "día 2026-12-21 bicing: 1440 capturas -> 790,560 filas (0.57 MB tabla + 1.78 MB crudo)",
+   "día 2026-12-21 bicing_info: 4 capturas -> 2,196 filas (0.03 MB tabla + 0.02 MB crudo)",
+   "día 2026-12-21 trafico: 247 capturas -> 131,898 filas (0.04 MB tabla + 0.05 MB crudo)",
+   "día 2026-12-21 tiempo: 96 capturas -> 96 filas (0.01 MB tabla + 0.00 MB crudo)",
+   "día 2026-12-21 bus: 720 capturas -> 67,662 filas (0.41 MB tabla + 0.62 MB crudo)",
+   "día 2026-12-21 incidencias_bcn: 247 capturas -> 1,315 filas (0.01 MB tabla + 0.00 MB crudo)",
+   "día 2026-12-21 incidencias_sct: 288 capturas -> 53,460 filas (0.02 MB tabla + 0.08 MB crudo)",
    "referencias: estaciones_bicing (552), tramos_trafico (527), paradas_bus (4284), lineas_bus (129), calendario (730)",
-   "gold bicing_15min 2026-12-18: 52,704 filas",
-   "gold trafico_15min 2026-12-18: 51,264 filas",
-   "gold tiempo_15min 2026-12-18: 96 filas",
-   "gold incidencias 2026-12-18: 396 filas",
-   "gold bus_llegadas 2026-12-18: 65,642 filas",
-   "gold bus_retrasos_15min 2026-12-18: 10,164 filas",
    "gold bicing_15min 2026-12-19: 52,704 filas",
    "gold trafico_15min 2026-12-19: 49,128 filas",
    "gold tiempo_15min 2026-12-19: 96 filas",
@@ -69,22 +70,28 @@
    "gold incidencias 2026-12-20: 228 filas",
    "gold bus_llegadas 2026-12-20: 46,577 filas",
    "gold bus_retrasos_15min 2026-12-20: 7,099 filas",
-   "gold entreno_bicing 2026-12-17: 52,704 filas",
-   "gold entreno_trafico 2026-12-17: 49,128 filas",
-   "gold entreno_bus 2026-12-17: 29,235 filas",
+   "gold bicing_15min 2026-12-21: 52,704 filas",
+   "gold trafico_15min 2026-12-21: 50,196 filas",
+   "gold tiempo_15min 2026-12-21: 96 filas",
+   "gold incidencias 2026-12-21: 308 filas",
+   "gold bus_llegadas 2026-12-21: 64,466 filas",
+   "gold bus_retrasos_15min 2026-12-21: 9,984 filas",
    "gold entreno_bicing 2026-12-18: 52,704 filas",
    "gold entreno_trafico 2026-12-18: 51,264 filas",
    "gold entreno_bus 2026-12-18: 29,787 filas",
    "gold entreno_bicing 2026-12-19: 52,704 filas",
    "gold entreno_trafico 2026-12-19: 46,992 filas",
    "gold entreno_bus 2026-12-19: 20,092 filas",
+   "gold entreno_bicing 2026-12-20: 52,704 filas",
+   "gold entreno_trafico 2026-12-20: 46,992 filas",
    "gold entreno_bus 2026-12-20: 14,900 filas",
-   "AVISO calidad 2026-12-18 trafico: 237/288 capturas, mayor hueco 17.0 min",
-   "AVISO calidad 2026-12-18 incidencias_bcn: 237/288 capturas, mayor hueco 17.0 min",
+   "gold entreno_bus 2026-12-21: 29,230 filas",
    "AVISO calidad 2026-12-19 trafico: 244/288 capturas, mayor hueco 21.0 min",
    "AVISO calidad 2026-12-19 incidencias_bcn: 244/288 capturas, mayor hueco 21.0 min",
    "AVISO calidad 2026-12-20 trafico: 242/288 capturas, mayor hueco 20.0 min",
    "AVISO calidad 2026-12-20 incidencias_bcn: 242/288 capturas, mayor hueco 20.0 min",
+   "AVISO calidad 2026-12-21 trafico: 247/288 capturas, mayor hueco 17.0 min",
+   "AVISO calidad 2026-12-21 incidencias_bcn: 247/288 capturas, mayor hueco 17.0 min",
    "catálogo: 14 tablas"
   ],
   "errores": []
